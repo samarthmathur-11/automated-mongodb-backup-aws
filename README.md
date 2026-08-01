@@ -189,17 +189,9 @@ automated-mongodb-backup-aws/
 ## 👤 Author
 
 **Samarth Mathur**
-- 🎓 BCA — Cloud Computing & Cyber Security | Semester 5
-- 🏛️ Sri Balaji University, Pune
-- 🏢 Internship: Cloud Counselage Pvt. Ltd. (Apr 2026 – Jun 2026)
-- 💼 Roll Number: BCA2403037
 
----
 
 ## 📄 License
 
 This project was developed as part of the **Global Professional Internship (GPI)** program at **Cloud Counselage Pvt. Ltd.**
 
----
-
-⭐ **If you found this project helpful, please give it a star!** ⭐
